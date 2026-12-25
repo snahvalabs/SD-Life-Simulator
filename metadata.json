@@ -1,0 +1,6 @@
+{
+  "name": "SD Ceria Nusantara",
+  "description": "Game life simulator anak SD bergrafis pixel art 2D yang ceria dan edukatif dengan seragam putih merah, misi matematika dan sains, kustomisasi karakter, mini-game jam istirahat, dan ending kelulusan menuju SMP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
